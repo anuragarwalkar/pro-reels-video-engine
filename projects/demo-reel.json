@@ -1,0 +1,164 @@
+{
+  "title": "4K Reels Engine Showcase",
+  "fps": 30,
+  "colorGrade": "teal-orange",
+  "typography": "bold-viral",
+  "accentColor": "#FF3B5C",
+  "showFilmGrain": true,
+  "grainOpacity": 0.055,
+  "vignetteIntensity": 0.4,
+  "showProgressBar": true,
+  "showSafeZones": false,
+  "showCinematicBars": false,
+  "enableSfx": true,
+  "sfxVolume": 0.48,
+  "watermark": "@proreels.engine",
+  "music": {
+    "src": "media/demo-beat.wav",
+    "volume": 0.34,
+    "startFromSeconds": 0,
+    "duckDuringSpeech": true,
+    "fadeInSeconds": 0.35,
+    "fadeOutSeconds": 0.8
+  },
+  "clips": [
+    {
+      "id": "hook-scene",
+      "src": "media/sample-01.mp4",
+      "mediaType": "video",
+      "durationInSeconds": 2.8,
+      "startFromSeconds": 0,
+      "playbackRate": 1,
+      "volume": 0,
+      "cameraMotion": "punch-in",
+      "focusX": 50,
+      "focusY": 50,
+      "transitionOut": "whip-left",
+      "transitionDurationSeconds": 0.38,
+      "sfxOnCut": "impact",
+      "speedRampPeak": true
+    },
+    {
+      "id": "pacing-scene",
+      "src": "media/sample-02.mp4",
+      "mediaType": "video",
+      "durationInSeconds": 2.9,
+      "startFromSeconds": 0,
+      "playbackRate": 1,
+      "volume": 0,
+      "cameraMotion": "push-in",
+      "focusX": 50,
+      "focusY": 50,
+      "transitionOut": "zoom-burst",
+      "transitionDurationSeconds": 0.42,
+      "sfxOnCut": "whoosh",
+      "speedRampPeak": true
+    },
+    {
+      "id": "grade-scene",
+      "src": "media/sample-03.mp4",
+      "mediaType": "video",
+      "durationInSeconds": 2.9,
+      "startFromSeconds": 0,
+      "playbackRate": 1,
+      "volume": 0,
+      "cameraMotion": "drift-right",
+      "focusX": 50,
+      "focusY": 50,
+      "transitionOut": "light-leak",
+      "transitionDurationSeconds": 0.45,
+      "sfxOnCut": "flash",
+      "speedRampPeak": false
+    },
+    {
+      "id": "cta-scene",
+      "src": "media/sample-04.mp4",
+      "mediaType": "video",
+      "durationInSeconds": 3.0,
+      "startFromSeconds": 0,
+      "playbackRate": 1,
+      "volume": 0,
+      "cameraMotion": "pull-out",
+      "focusX": 50,
+      "focusY": 50,
+      "transitionOut": "none",
+      "transitionDurationSeconds": 0,
+      "sfxOnCut": "chime",
+      "speedRampPeak": false
+    }
+  ],
+  "overlays": [
+    {
+      "id": "ov-hook",
+      "kind": "hook",
+      "text": "STOP SCROLLING EDIT LIKE A PRO",
+      "subtext": "4K • 9:16 • REELS ENGINE",
+      "startSeconds": 0.08,
+      "durationSeconds": 2.35,
+      "position": "center",
+      "animation": "slam-zoom",
+      "accentColor": "#FF3B5C",
+      "sfx": "impact",
+      "emphasisWords": ["PRO", "EDIT"]
+    },
+    {
+      "id": "ov-transitions",
+      "kind": "lower-third",
+      "text": "Smooth Transitions",
+      "subtext": "Whip • Zoom • Light Leak • Glitch",
+      "startSeconds": 2.7,
+      "durationSeconds": 2.2,
+      "position": "lower-third",
+      "animation": "slide-up",
+      "accentColor": "#00D4FF",
+      "sfx": "pop",
+      "emphasisWords": []
+    },
+    {
+      "id": "ov-stat",
+      "kind": "stat",
+      "text": "4K",
+      "subtext": "2160 × 3840 MASTER OUTPUT",
+      "startSeconds": 5.3,
+      "durationSeconds": 2.15,
+      "position": "center",
+      "animation": "pop-spring",
+      "accentColor": "#FFB800",
+      "sfx": "riser",
+      "emphasisWords": []
+    },
+    {
+      "id": "ov-cta",
+      "kind": "cta",
+      "text": "READY TO DROP YOUR CLIPS?",
+      "subtext": "DROP IN /INPUT & RUN",
+      "startSeconds": 8.0,
+      "durationSeconds": 2.3,
+      "position": "center",
+      "animation": "kinetic-words",
+      "accentColor": "#FF3B5C",
+      "sfx": "chime",
+      "emphasisWords": ["CLIPS?"]
+    }
+  ],
+  "captions": [
+    {
+      "startSeconds": 0.25,
+      "endSeconds": 2.35,
+      "text": "Built for high retention Instagram Reels",
+      "highlightWord": "retention"
+    },
+    {
+      "startSeconds": 2.6,
+      "endSeconds": 4.95,
+      "text": "Beat synced cuts with motion transitions",
+      "highlightWord": "transitions"
+    },
+    {
+      "startSeconds": 5.2,
+      "endSeconds": 7.55,
+      "text": "Cinematic color grading and safe text zones",
+      "highlightWord": "grading"
+    }
+  ]
+}

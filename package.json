@@ -1,0 +1,39 @@
+{
+  "name": "pro-reels-video-engine",
+  "version": "1.0.0",
+  "description": "4K 9:16 Instagram Reels Video Engine powered by Remotion, FFmpeg, and senior-editor directorial blueprints",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "doctor": "node scripts/check-tools.mjs",
+    "studio": "remotion studio",
+    "setup:sfx": "node scripts/setup-sfx.mjs",
+    "setup:samples": "node scripts/generate-samples.mjs",
+    "setup:all": "npm run setup:sfx && npm run setup:samples && npm run doctor",
+    "auto-edit": "node scripts/auto-edit.mjs",
+    "render:draft": "node scripts/render-reel.mjs --profile draft",
+    "render:1080": "node scripts/render-reel.mjs --profile reels-1080-60",
+    "render:4k": "node scripts/render-reel.mjs --profile reels-4k-30",
+    "render:4k60": "node scripts/render-reel.mjs --profile reels-4k-60",
+    "reel": "node scripts/auto-edit.mjs && node scripts/render-reel.mjs --profile reels-4k-30",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.280",
+    "@remotion/google-fonts": "^4.0.280",
+    "@remotion/media-utils": "^4.0.280",
+    "@remotion/transitions": "^4.0.280",
+    "@remotion/zod-types": "^4.0.280",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.280",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.3"
+  }
+}

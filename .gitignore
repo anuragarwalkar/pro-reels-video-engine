@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# Rendered video outputs & user raw media
+output/
+input/*
+!input/.gitkeep
+public/media/active_*
+
+# Logs & OS junk
+*.log
+npm-debug.log*
+.DS_Store
+.env
+.env.*
