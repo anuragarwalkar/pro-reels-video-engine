@@ -8,7 +8,12 @@ __pycache__/
 output/
 input/*
 !input/.gitkeep
-public/media/active_*
+public/media/*
+!public/media/demo-beat.wav
+!public/media/sample-*.mp4
+
+# Scratch & temporary files
+scratch/
 
 # Logs & OS junk
 *.log
@@ -17,6 +22,12 @@ npm-debug.log*
 .env
 .env.*
 
-public/
-scratch/
+# Custom per-reel scripts, blueprints & compositions (kept local, not shared)
+scripts/extract-*.mjs
+projects/*.json
+!projects/demo-reel.json
+src/compositions/*.tsx
+!src/compositions/ProReel.tsx
+src/components/*FX*.tsx
+src/components/*Custom*.tsx
 src/*
