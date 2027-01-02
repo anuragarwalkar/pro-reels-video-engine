@@ -1,5 +1,5 @@
 ---
-name: instagram-reel-maker
+name: instagram-reel-editor
 description: >-
   Creates studio-grade 4K 9:16 Instagram Reels in Remotion from raw clips,
   voiceover, script, and background music. Use when the user asks to create,
@@ -25,7 +25,7 @@ typography tips, read [references/playbook.md](./references/playbook.md).
    speech pauses on the voiceover:
 
    ```bash
-   python3 .agents/skills/instagram-reel-maker/scripts/inspect-media.py \
+   python3 .agents/skills/instagram-reel-editor/scripts/inspect-media.py \
      --input input \
      --out scratch/inspect \
      --vo "<path-to-voiceover-audio>"
@@ -89,7 +89,7 @@ typography tips, read [references/playbook.md](./references/playbook.md).
    4K cover JPEG:
 
    ```bash
-   bash .agents/skills/instagram-reel-maker/scripts/master-4k.sh \
+   bash .agents/skills/instagram-reel-editor/scripts/master-4k.sh \
      scratch/<slug>-raw-4k.mp4 \
      output/<slug>-reel-4k.mp4 \
      output/<slug>-cover-4k.jpg \
