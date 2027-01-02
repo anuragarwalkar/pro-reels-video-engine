@@ -8,7 +8,7 @@ description: >-
   zones, and loudness mastering.
 ---
 
-# Instagram Reel Maker (4K 9:16)
+# Instagram Reel Editor (4K 9:16)
 
 Repeatable workflow for turning raw footage + voiceover + script + background
 music in `input/` into a broadcast-mastered `2160×3840` Instagram Reel in
